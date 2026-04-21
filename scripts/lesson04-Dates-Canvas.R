@@ -1,7 +1,7 @@
 rm(list=ls());                         # clear Environment tab
 options(show.error.locations = TRUE);  # show line numbers on error
 library(package=ggplot2);              # get the GGPlot package
-
+#change change
 #source(file="scripts/reference.R");  
 weatherData = read.csv(file="data/Lansing2016NOAA.csv", 
                        stringsAsFactors = FALSE);
@@ -166,3 +166,4 @@ plot7 = ggplot(data=weatherData) +
                date_labels = format("%m/%d"));
 
 plot(plot7);
+

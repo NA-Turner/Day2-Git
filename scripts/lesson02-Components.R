@@ -1,6 +1,9 @@
 rm(list=ls());                         # clear Environment tab
 library(package=ggplot2);              # get the GGPlot package
-
+#adding code 
+#adding text
+library()
+fd
 # read in CSV file and save the content to weatherData
 weatherData = read.csv(file="data/Lansing2016NOAA.csv");
 
